@@ -1,7 +1,7 @@
 ---
 title: "Setting boundaries with in-laws without breaking the family"
-seoTitle: "How to Set Boundaries With In-Laws (Without a Fight)"
-description: "How to set healthy boundaries with in-laws while keeping the family close: agreeing as a couple first, what to say, living nearby, and handling criticism."
+seoTitle: "How to Set Boundaries With In-Laws: A Desi Couple's Guide"
+description: "How to set boundaries with in-laws in a Bangladeshi or desi family without a fight: agree as a couple, what to say, joint-family living, and staying close."
 date: 2026-11-19
 author: "BiyeHobe Team"
 category: "Family & Parents"
@@ -84,6 +84,32 @@ Boundaries work best alongside real effort to stay close:
 - Include parents in celebrations and milestones.
 - Ask for their stories and advice on things where you genuinely value it.
 - Show appreciation. A small gesture goes a long way.
+
+## Common questions
+
+### How do I set boundaries with in-laws without being rude?
+
+Agree with your spouse first, let each of you speak to your own parents, and lead with warmth:
+say what you appreciate before what you need. Keep it short and calm, and repeat it kindly if
+needed. A boundary is about what you will do, not about controlling what they do.
+
+### How do I get along with my in-laws?
+
+Show genuine interest in their lives, include them in milestones, and let small comments go.
+Respect their experience even when you choose differently. Most in-law tension eases once
+everyone sees that the couple is a united, respectful team.
+
+### Is it okay to live with in-laws after marriage?
+
+Yes, many couples do, and it can work beautifully. It goes best when you agree on privacy,
+household roles and decision-making before you move in, and when there is a plan if it stops
+working.
+
+### What if my spouse won't set boundaries with their parents?
+
+Talk about it privately, without blaming their parents, and focus on how a situation makes you
+feel. Agree on one small step first. If you keep getting stuck, a couples counsellor or a
+respected, neutral elder can help you both.
 
 ## When to get help
 
