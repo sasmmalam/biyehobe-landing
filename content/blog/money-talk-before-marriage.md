@@ -100,4 +100,5 @@ you to send money, especially someone you have never met in person.
 
 Behind every money conversation is a question about values: security, generosity, family, freedom.
 When you understand why your partner treats money the way they do, the numbers get much easier to
-agree on.
+agree on. If family financial support is a sticking point, our guide to
+[setting boundaries with in-laws](/blog/setting-boundaries-with-in-laws) can help.

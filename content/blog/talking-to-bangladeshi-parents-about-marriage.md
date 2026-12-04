@@ -95,4 +95,5 @@ meet people in person.
 
 The best outcome is not you winning or your parents winning. It is a marriage that you chose, with
 a family that feels part of it. That starts with one honest conversation, and it usually goes
-better than you expect.
+better than you expect. After the wedding, the same skills help with in-laws: see our guide to
+[setting boundaries with in-laws](/blog/setting-boundaries-with-in-laws).

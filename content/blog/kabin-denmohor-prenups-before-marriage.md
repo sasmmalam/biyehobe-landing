@@ -1,11 +1,11 @@
 ---
-title: "Kabin, denmohor and prenups: what Bangladeshis abroad should know before signing"
-seoTitle: "Kabin, Denmohor and Prenups: Know Before You Sign"
-description: "A calm guide for Bangladeshis abroad to the kabinnama, denmohor and prenups: what each one is, how they differ, and what to check before anyone signs."
+title: "Bangladeshi marriage certificate, mahr and prenups: what to know before signing"
+seoTitle: "Bangladeshi Marriage Certificate, Mahr and Prenups Explained"
+description: "A guide for Bangladeshis abroad to the Bangladeshi marriage certificate (kabinnama), mahr and prenups: what each means and what to check before you sign."
 date: 2026-11-30
 author: "BiyeHobe Team"
 category: "Preparing for Marriage"
-tags: [kabin, denmohor, mahr, prenup, marriage contract, NRB]
+tags: [marriage certificate, mahr, prenup, marriage contract, kabin, NRB]
 draft: false
 ---
 
@@ -21,7 +21,7 @@ This guide explains, in plain words, what the kabinnama and denmohor are, what a
 in Canada, the US and Australia it can differ by province or state too. Before you sign anything,
 speak to a licensed family lawyer where you live.*
 
-## What the kabinnama is
+## What the Bangladeshi marriage certificate (kabinnama) is
 
 The kabinnama (often just "the kabin") is the marriage contract and registration record used for
 Muslim marriages in Bangladesh. These marriages are registered under the
@@ -36,7 +36,7 @@ should be a decision, not something nobody read.
 Families of other faiths have their own customs and registration rules. If you are marrying in a
 Hindu, Buddhist or Christian ceremony, ask the person conducting it what is recorded and where.
 
-## What denmohor is, and what it is not
+## What mahr (denmohor) is, and what it is not
 
 Denmohor (mahr) is a payment or gift the husband gives or promises to the wife as part of the
 marriage. It belongs to her. Families usually agree an amount, and part of it may be paid at the
@@ -54,7 +54,7 @@ A few things worth saying plainly:
   true. Writing that an amount was received when it was not leaves a record that does not match
   what happened.
 
-## Does a kabin count where you live?
+## Is a Bangladeshi marriage certificate valid where you live?
 
 This is the question many diaspora couples are really asking, and the honest answer is: it depends.
 
@@ -105,7 +105,7 @@ if one of them dies. Each country sets its own rules:
 A common thread: agreements made in a rush, without honest disclosure, or without each person
 having their own advice are the ones most at risk of being challenged.
 
-## Kabin and prenup: not either-or
+## Marriage certificate and prenup: not either-or
 
 Some couples sign a kabin for the religious and family side, and a separate marriage contract for
 the legal side where they live. Others decide one document is enough. There is no single right

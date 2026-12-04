@@ -83,4 +83,5 @@ to [online matrimony red flags](/blog/online-matrimony-safety-red-flags) has mor
 
 Some of the happiest couples met across continents. Others found each other in the same city. The
 right choice is the one where both people go in with open eyes, honest conversations, and families
-who support them.
+who support them. Once you are married, our guide to
+[setting boundaries with in-laws](/blog/setting-boundaries-with-in-laws) helps keep those families close.
