@@ -232,3 +232,134 @@ body {
     transition: none !important;
   }
 }
+
+/* ── Biodata Maker sheet (S71, /biodata) ──────────────────────────────────────
+   The preview and the printed PDF are the same element. --bd-accent is the
+   brand green (Classic) or near-black (Ink-saver). */
+.biodata-sheet {
+  background: white;
+  border: 1px solid rgba(13, 31, 26, 0.1);
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(13, 31, 26, 0.08);
+  padding: 36px 34px 24px;
+  color: #0D1F1A;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.biodata-sheet[lang="bn"] {
+  font-family: var(--font-bengali), var(--font-sans);
+}
+.bd-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--gold);
+}
+.bd-kicker {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  font-weight: 500;
+}
+.biodata-sheet[lang="bn"] .bd-kicker {
+  letter-spacing: 0.02em;
+  font-size: 13px;
+}
+.bd-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 34px;
+  line-height: 1.1;
+  color: var(--bd-accent);
+  margin-top: 4px;
+}
+.bd-sub {
+  margin-top: 6px;
+  color: rgba(13, 31, 26, 0.72);
+}
+.bd-photo {
+  width: 108px;
+  height: 132px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+}
+.bd-section {
+  margin-bottom: 16px;
+  break-inside: avoid;
+}
+.bd-h {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: white;
+  background: var(--bd-accent);
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+.biodata-sheet[lang="bn"] .bd-h {
+  letter-spacing: 0.02em;
+  font-size: 13px;
+}
+.bd-plain .bd-h {
+  color: var(--bd-accent);
+  background: none;
+  padding: 0;
+  border-bottom: 1px solid rgba(13, 31, 26, 0.3);
+  border-radius: 0;
+}
+.bd-row {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 12px;
+  padding: 4px 0;
+  border-bottom: 1px dotted rgba(13, 31, 26, 0.15);
+}
+.bd-label {
+  color: rgba(13, 31, 26, 0.62);
+}
+.bd-value {
+  color: #0D1F1A;
+  overflow-wrap: anywhere;
+}
+.bd-para {
+  white-space: pre-wrap;
+  color: #0D1F1A;
+}
+.bd-footer {
+  margin-top: 18px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(13, 31, 26, 0.1);
+  text-align: center;
+  font-size: 10px;
+  color: rgba(13, 31, 26, 0.55);
+}
+@media (max-width: 480px) {
+  .biodata-sheet { padding: 24px 18px 18px; }
+  .bd-name { font-size: 28px; }
+  .bd-photo { width: 84px; height: 104px; }
+}
+.bd-print-root { display: none; }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body:has(.bd-print-root) { background: white; }
+  body:has(.bd-print-root) > *:not(.bd-print-root) { display: none !important; }
+  .bd-print-root { display: block; }
+  .bd-print-root .biodata-sheet {
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+  }
+}

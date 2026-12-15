@@ -7,6 +7,7 @@ const FOOTER_LINKS = [
   { label: "FAQ", href: "/faq" },
   { label: "Safety & trust", href: "/safety" },
   { label: "Child safety", href: "/child-safety" },
+  { label: "Free Biodata Maker", href: "/biodata" },
   { label: "Become a Matchmaker (Ghotok) Partner", href: "/ghotok-partners" },
   // Set at build time in next.config.ts: only once a post is published.
   ...(process.env.NEXT_PUBLIC_HAS_BLOG_POSTS === "true"
