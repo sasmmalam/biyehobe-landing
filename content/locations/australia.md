@@ -1,7 +1,7 @@
 ---
 country: "Australia"
-seoTitle: "Bangladeshi Matrimony in Australia: Sydney, Melbourne & More"
-description: "A serious, private way for Bangladeshi Australians to meet for marriage, in Sydney, Melbourne, Brisbane, Perth, Canberra and beyond. Made for us."
+seoTitle: "Bangladeshi Matrimony & Matrimonial App in Australia"
+description: "Looking for a Bangladeshi or Bengali bride or groom in Australia? A private matrimonial app for Sydney, Melbourne, Brisbane, Perth and beyond."
 heading: "Bangladeshi matrimony in Australia"
 intro: "Many Bangladeshi Australians came to study or work, built careers, and are now ready for the next chapter. Finding the right partner shouldn't depend on luck."
 cities: [Sydney, Melbourne, Brisbane, Perth, Canberra, Adelaide]
@@ -16,6 +16,8 @@ faq:
     a: "Yes. Marital status is part of every profile, and many people are starting a second chapter."
   - q: "How do I know a profile is real?"
     a: "Members can verify themselves with a live selfie check, and their main photo is matched against that selfie. The verified tick appears only when both pass. It is required before members can match, and it does not check ID."
+  - q: "Is BiyeHobe a Bangladeshi matrimonial site or an app?"
+    a: "It's a matrimonial app for Android and iPhone, built only for marriage. This website has information and the waitlist."
 ---
 
 ## A growing community, far from everywhere
@@ -39,6 +41,12 @@ Finding a partner here has its own challenges:
 - **Second-generation Bangladeshi Australians** who want someone who understands both cultures.
 - **Divorced or widowed people and single parents** starting a new chapter.
 - **Parents**, here or in Bangladesh, helping their children search seriously.
+
+## Looking for a Bangladeshi bride or groom in Australia?
+
+Whether you search for a Bangladeshi matrimonial site, Bengali matrimony or a Bangladeshi spouse in
+Australia, BiyeHobe is a matrimonial app built for marriage, not casual dating. Search close to home
+or across the country.
 
 ## What makes it different
 

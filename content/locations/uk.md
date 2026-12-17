@@ -1,7 +1,7 @@
 ---
 country: "UK"
-seoTitle: "Bangladeshi Matrimony in the UK: London, Birmingham & More"
-description: "A serious, private way for British Bangladeshis to meet for marriage, from London and Tower Hamlets to Birmingham, Oldham and Luton. Made for us."
+seoTitle: "Bangladeshi Matrimony & Marriage App in the UK"
+description: "Looking for a Bangladeshi or Bengali bride or groom in the UK? A private, marriage-focused matrimonial app for London, Birmingham, Oldham and beyond."
 heading: "Bangladeshi matrimony in the UK"
 intro: "The UK has one of the oldest and largest Bangladeshi communities outside Bangladesh. Yet finding the right life partner can still feel like searching in the dark."
 cities: [London, Birmingham, Manchester, Oldham, Luton, Bradford]
@@ -16,6 +16,8 @@ faq:
     a: "Yes. Marital status is part of every profile, and many people are starting a second chapter."
   - q: "How do I know a profile is real?"
     a: "Members can verify themselves with a live selfie check, and their main photo is matched against that selfie. The verified tick appears only when both pass. It is required before members can match, and it does not check ID."
+  - q: "Is BiyeHobe a Muslim marriage site?"
+    a: "BiyeHobe is a matrimonial app for Bangladeshis of every faith. Religion is part of every profile, and you choose your own preferences."
 ---
 
 ## A large community, and still hard to meet the right person
@@ -41,6 +43,13 @@ You might think that makes finding a partner easy. Many people find the opposite
 - **Students and newcomers** who would rather meet someone already living in the UK.
 - **Divorced or widowed people and single parents** starting again.
 - **Parents** helping their sons and daughters search seriously.
+
+## Looking for a Bangladeshi bride or groom in the UK?
+
+Whether you search for Bangladeshi marriage sites, a Bengali matrimonial service or a British
+Bangladeshi spouse, BiyeHobe is a matrimonial app built for marriage, not casual dating. Many British
+Bangladeshis look for a Muslim marriage site; BiyeHobe welcomes every faith, and you can set your own
+faith preferences.
 
 ## What makes it different
 

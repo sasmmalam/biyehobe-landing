@@ -1,7 +1,7 @@
 ---
 country: "Canada"
-seoTitle: "Bangladeshi Matrimony in Canada: Toronto, Montreal & More"
-description: "A serious, private way for Bangladeshi singles in Canada to meet: Toronto, Montreal, Calgary, Ottawa and beyond. Selfie verification and photo privacy."
+seoTitle: "Bangladeshi Matrimony & Matrimonial App in Canada"
+description: "Looking for a Bangladeshi or Bengali bride or groom in Canada? A private, marriage-focused matrimonial app for Toronto, Montreal, Calgary and beyond."
 heading: "Bangladeshi matrimony in Canada"
 intro: "From Toronto to Calgary, Bangladeshi Canadians are building careers, families and lives here. Finding a life partner who shares both worlds shouldn't depend on luck."
 cities: [Toronto, Montreal, Calgary, Edmonton, Ottawa, Vancouver]
@@ -16,6 +16,10 @@ faq:
     a: "Yes. Marital status is part of every profile, and many people on BiyeHobe are starting a second chapter. You can choose who you would like to meet."
   - q: "How do I know a profile is real?"
     a: "Members can verify themselves with a live selfie check, and their main photo is matched against that selfie. The verified tick appears only when both pass. It is required before members can match, and it does not check ID."
+  - q: "Is BiyeHobe a Bangladeshi matrimonial site or an app?"
+    a: "It's a matrimonial app for Android and iPhone, with this website for information and the waitlist. It is built only for marriage, not casual dating."
+  - q: "Can parents use BiyeHobe to look for a bride or groom?"
+    a: "Parents are welcome to help their son or daughter search, and families can be involved from the start. The person getting married always creates and controls their own profile."
 ---
 
 ## Singles everywhere, but how do you meet?
@@ -42,6 +46,15 @@ maybe in the same city. They just have no way of knowing who else is looking.
 - **Newcomers and students** who would rather meet someone already living here.
 - **Divorced or widowed people and single parents** starting a new chapter.
 - **Parents** helping their sons and daughters search seriously.
+
+## Looking for a Bangladeshi bride or groom in Canada?
+
+Whether you call it a Bangladeshi matrimonial site, Bengali matrimony or simply "marriage media", the
+goal is the same: finding a Bangladeshi spouse in Canada who is serious about marriage. BiyeHobe is a
+matrimonial app made for exactly that. You can search for a Bangladeshi bride or groom near you, or
+across Canada, by values, education, career, faith and family plans.
+
+Living in the GTA? See our page on [Bangladeshi matrimony in Toronto](/bangladeshi-matrimony/toronto).
 
 ## What makes it different
 
