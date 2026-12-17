@@ -19,7 +19,7 @@ const ANDROID_GROUP_URL = "https://groups.google.com/g/biyehobe-founding";
 const ANDROID_OPTIN_URL = "https://play.google.com/apps/testing/com.biyehobe.app";
 const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.biyehobe.app";
 const TESTFLIGHT_APP_URL = "https://apps.apple.com/app/testflight/id899247664";
-const IOS_TESTFLIGHT_URL = ""; // e.g. https://testflight.apple.com/join/XXXXXXXX
+const IOS_TESTFLIGHT_URL = "https://testflight.apple.com/join/r4BM4jRK"; // public link, limit 200 (live once Apple approves the beta)
 
 const ink = "rgba(13,31,26,0.72)";
 
