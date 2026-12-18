@@ -10,8 +10,8 @@ import { type FoundingStats, referralLink } from "./waitlist-shared";
 // them, a token or an IP.
 
 export const FOUNDING_MEMBER_LIMIT = 500;
-/** The First 100 is 50 women + 50 men. */
-export const FIRST_100_PER_GENDER = 50;
+/** The First 200 is 100 women + 100 men. */
+export const FIRST_200_PER_GENDER = 100;
 export const CONFIRM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
 const SENDER = "BiyeHobe <hello@send.biyehobe.com>";
@@ -309,8 +309,8 @@ export async function getFoundingStats(): Promise<FoundingStats | null> {
       women,
       men,
       total,
-      womenLeft: Math.max(0, FIRST_100_PER_GENDER - women),
-      menLeft: Math.max(0, FIRST_100_PER_GENDER - men),
+      womenLeft: Math.max(0, FIRST_200_PER_GENDER - women),
+      menLeft: Math.max(0, FIRST_200_PER_GENDER - men),
       totalLeft: Math.max(0, FOUNDING_MEMBER_LIMIT - total),
     };
   } catch (e) {

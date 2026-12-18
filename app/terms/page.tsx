@@ -24,7 +24,7 @@ import {
   UL,
 } from "../components/Legal";
 
-const UPDATED = "20 November 2026";
+const UPDATED = "18 December 2026";
 
 export const metadata: Metadata = {
   title: "Terms of Use — BiyeHobe",
@@ -141,19 +141,26 @@ export default function Terms() {
           You must be 18 or older to join the waitlist, and please only sign up with your own email address. Joining doesn&apos;t guarantee a place, priority or any particular feature, apart from the Founding Members perks below.
         </P>
 
-        <H2 id="founding-members">Founding Members offer</H2>
+        <H2 id="founding-members">Founding Members offer (early bird)</H2>
         <P>Everyone who joins the waitlist before it closes gets at least 3 months of BiyeHobe Gold, our premium membership, free at launch.</P>
         <P>The first 500 confirmed waitlist members are Founding Members:</P>
         <UL>
-          <LI><strong>The First 100</strong>{" "}(50 women and 50 men): 6 months of BiyeHobe Gold free, a permanent &ldquo;Founding Member&rdquo; badge, and an invitation to the first GTA Founding Members meetup (early 2027).</LI>
-          <LI><strong>Members 101–500:</strong>{" "}3 months of BiyeHobe Gold free, plus 50% off the first year.</LI>
-          <LI><strong>Referrals:</strong>{" "}+1 free month for each friend you refer who joins, up to +6 months. Three successful referrals move you into the First 100.</LI>
+          <LI><strong>The First 200</strong>{" "}(100 women and 100 men): 1 year of BiyeHobe Gold free, a permanent &ldquo;Founding Member&rdquo; badge, early access to new premium features before everyone else, and invitations to BiyeHobe events and promotions, including the first GTA Founding Members meetup (early 2027).</LI>
+          <LI><strong>Members 201–500:</strong>{" "}3 months of BiyeHobe Gold free, plus 50% off the first year.</LI>
+          <LI><strong>Referrals before launch:</strong>{" "}+1 free month for each friend you refer who joins, up to +6 months. Three successful referrals move you into the First 200.</LI>
+          <LI><strong>Referrals after launch:</strong>{" "}when a friend you referred becomes a paying BiyeHobe Gold member and stays past the refund period, you get an extra free month of Gold. Rewards are Gold time, never cash.</LI>
         </UL>
         <P>
-          Perks start when the app launches. The offer closes when we reach 500 members or on launch day, whichever comes first. BiyeHobe Gold means our paid features, once they exist.
+          Free Gold ends on its own. You don&apos;t need to give a card for it, and it never turns into a paid plan unless you choose to buy one.
+        </P>
+        <P>
+          Perks start when the app launches. The offer closes when we reach 500 members or on launch day, whichever comes first. BiyeHobe Gold means our paid features, once they exist. Members who joined before 18 December 2026 keep whichever offer is better for them.
         </P>
         <P>
           Spots are counted per confirmed waitlist sign-up; duplicate or fake sign-ups and self-referrals don&apos;t count; we may end the offer early only by closing it to new sign-ups — perks already earned are kept.
+        </P>
+        <P>
+          <strong>Success Story gift.</strong>{" "}If you met your spouse on BiyeHobe, at least one of you is a Founding Member, and you both agree to share your story publicly, BiyeHobe may choose to send you a wedding gift worth up to $200 CAD. Gifts are chosen at BiyeHobe&apos;s discretion, are not guaranteed, are limited by a yearly budget, and can&apos;t be exchanged for cash.
         </P>
 
         <H2>What belongs to us</H2>
