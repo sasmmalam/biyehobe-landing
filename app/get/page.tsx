@@ -100,6 +100,20 @@ export default function GetPage() {
 
         <section className="pb-20">
           <div className="max-w-xl mx-auto px-5 flex flex-col gap-6">
+            {/* On a computer: scan with your phone. Hidden on phones. */}
+            <div
+              className="hidden md:flex items-center gap-6 rounded-2xl p-6"
+              style={{ backgroundColor: "white", border: "1px solid rgba(13,31,26,0.1)" }}
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/get-qr.svg" alt="QR code for biyehobe.com/get" width={140} height={140} />
+              <p className="leading-relaxed" style={{ color: ink }}>
+                <strong style={{ color: "var(--dark)", fontWeight: 500 }}>On a computer?</strong> Scan
+                this code with your phone&apos;s camera to open this page there, then follow the steps
+                for your phone.
+              </p>
+            </div>
+
             <Card title="Android">
               <ol className="flex flex-col gap-4">
                 <Step n={1}>
