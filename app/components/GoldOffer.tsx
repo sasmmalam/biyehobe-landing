@@ -37,7 +37,7 @@ export default function GoldOfferLine({
         className="inline-block align-middle rounded-full mr-2"
         style={{ width: "6px", height: "6px", backgroundColor: "var(--gold)" }}
       />
-      Join the waitlist and get 3 months of{" "}
+      Join the waitlist and get at least 3 months of{" "}
       <strong style={{ fontWeight: 500, color: onDark ? "white" : "var(--dark)" }}>
         BiyeHobe Gold
       </strong>
@@ -49,7 +49,7 @@ export default function GoldOfferLine({
       >
         free
       </Link>{" "}
-      when we launch.
+      when we launch. The first 200 get a full year.
     </p>
   );
 }

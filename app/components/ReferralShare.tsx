@@ -121,7 +121,7 @@ export default function ReferralShare({
         >
           free
         </Link>{" "}
-        when we launch. Each friend who joins adds a free month, up to 6.
+        when we launch, or a full year if you&apos;re in the first 200. Each friend who joins adds a free month, up to 6.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <button type="button" onClick={copy} style={{ ...BUTTON, ...t.primary }}>
