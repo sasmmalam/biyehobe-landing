@@ -722,7 +722,7 @@ export default function Home() {
               className="mt-4 max-w-2xl"
               style={{ fontFamily: "var(--font-sans)", fontSize: "17px", lineHeight: 1.6, color: "rgba(255,255,255,0.85)" }}
             >
-              What we are building next, with AI used to protect you, not to sell you.
+              What we are building next: AI that keeps you safe and makes it personal.
             </p>
           </FadeUp>
           <FadeUp delay={100}>
