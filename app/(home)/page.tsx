@@ -12,6 +12,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Logo from "../components/Logo";
 import BuiltDifferently from "../components/BuiltDifferently";
+import ComingSoon from "../components/ComingSoon";
 import WaitlistForm from "../components/WaitlistForm";
 import PhoneScreen, { ScreensCaption } from "../components/PhoneScreen";
 import GoldOfferLine from "../components/GoldOffer";
@@ -635,7 +636,7 @@ export default function Home() {
           <FadeUp className="mb-12">
             <SectionHeading
               title="Safety first, especially for women"
-              line="You decide who sees your photos and who can talk to you. Here is how that works in the app."
+              line="You decide who sees your photos and who can talk to you. And we never sell your data. Here is how that works in the app."
             />
           </FadeUp>
           <FadeUp delay={100}>
@@ -685,6 +686,47 @@ export default function Home() {
 
           <FadeUp delay={100}>
             <BuiltDifferently />
+          </FadeUp>
+        </div>
+      </section>
+
+      {/* ── Coming soon (planned features only; see ComingSoon.tsx) ── */}
+      <section id="coming-soon" style={{ backgroundColor: "var(--green)" }}>
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 py-20">
+          <FadeUp className="mb-12">
+            <p
+              style={{
+                fontFamily: "var(--font-sans)",
+                fontWeight: 500,
+                fontSize: "11px",
+                textTransform: "uppercase",
+                letterSpacing: "0.12em",
+                color: "var(--gold-light)",
+                marginBottom: "12px",
+              }}
+            >
+              Coming soon
+            </p>
+            <h2
+              style={{
+                fontFamily: "var(--font-display)",
+                fontWeight: 700,
+                fontSize: "clamp(36px, 5vw, 52px)",
+                color: "white",
+                lineHeight: 1.1,
+              }}
+            >
+              The matchmaker (ghotok), reborn.
+            </h2>
+            <p
+              className="mt-4 max-w-2xl"
+              style={{ fontFamily: "var(--font-sans)", fontSize: "17px", lineHeight: 1.6, color: "rgba(255,255,255,0.85)" }}
+            >
+              What we are building next: AI that keeps you safe and makes it personal.
+            </p>
+          </FadeUp>
+          <FadeUp delay={100}>
+            <ComingSoon />
           </FadeUp>
         </div>
       </section>
