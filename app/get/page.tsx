@@ -5,8 +5,8 @@ import { CONTACT_EMAIL, pageMetadata } from "@/lib/site";
 
 // S72 /get — the one page the founding-members QR code points to. Early
 // access only: noindex, not in the sitemap, not linked from the nav.
-// Android = Play closed testing gated by a Google Group; iPhone = TestFlight
-// public link. Fill IOS_TESTFLIGHT_URL once Apple approves the beta.
+// Android = the public Play Store listing (production, Canada, live 2026-12-22).
+// iPhone = TestFlight public link until the App Store version is approved.
 
 export const metadata: Metadata = pageMetadata({
   title: "Get BiyeHobe — early access",
@@ -15,8 +15,6 @@ export const metadata: Metadata = pageMetadata({
   noindex: true,
 });
 
-const ANDROID_GROUP_URL = "https://groups.google.com/g/biyehobe-founding";
-const ANDROID_OPTIN_URL = "https://play.google.com/apps/testing/com.biyehobe.app";
 const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.biyehobe.app";
 const TESTFLIGHT_APP_URL = "https://apps.apple.com/app/testflight/id899247664";
 const IOS_TESTFLIGHT_URL = "https://testflight.apple.com/join/r4BM4jRK"; // public link, limit 200 (live once Apple approves the beta)
@@ -115,24 +113,10 @@ export default function GetPage() {
             </div>
 
             <Card title="Android">
-              <ol className="flex flex-col gap-4">
-                <Step n={1}>
-                  Join our early-access group with your Google account. You won&apos;t get emails
-                  from it.
-                  <br />
-                  <Button href={ANDROID_GROUP_URL}>Join the group</Button>
-                </Step>
-                <Step n={2}>
-                  Accept the invitation to test BiyeHobe.
-                  <br />
-                  <Button href={ANDROID_OPTIN_URL}>Become a tester</Button>
-                </Step>
-                <Step n={3}>
-                  Install BiyeHobe from Google Play.
-                  <br />
-                  <Button href={ANDROID_STORE_URL}>Open Google Play</Button>
-                </Step>
-              </ol>
+              <p className="leading-relaxed mb-3" style={{ color: ink }}>
+                BiyeHobe is on Google Play in Canada. Tap below and install it.
+              </p>
+              <Button href={ANDROID_STORE_URL}>Get it on Google Play</Button>
             </Card>
 
             <Card title="iPhone">
