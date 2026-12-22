@@ -137,7 +137,8 @@ export const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/child-safety", lastModified: "2026-11-20" },
   { path: "/ghotok-partners", lastModified: "2026-10-14" },
   { path: "/biodata", lastModified: "2026-12-15" },
+  { path: "/founding-members", lastModified: "2026-12-22" },
   { path: "/privacy", lastModified: "2026-11-20" },
-  { path: "/terms", lastModified: "2026-11-20" },
+  { path: "/terms", lastModified: "2026-12-22" },
   { path: "/delete-account", lastModified: "2026-11-20" },
 ];
