@@ -6,7 +6,7 @@ import { CONTACT_EMAIL, pageMetadata } from "@/lib/site";
 // S72 /get — the one page the founding-members QR code points to. Early
 // access only: noindex, not in the sitemap, not linked from the nav.
 // Android = the public Play Store listing (production, Canada, live 2026-12-22).
-// iPhone = TestFlight public link until the App Store version is approved.
+// iPhone = the App Store listing (Canada, live 2026-12-23).
 
 export const metadata: Metadata = pageMetadata({
   title: "Get BiyeHobe — early access",
@@ -16,24 +16,9 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.biyehobe.app";
-const TESTFLIGHT_APP_URL = "https://apps.apple.com/app/testflight/id899247664";
-const IOS_TESTFLIGHT_URL = "https://testflight.apple.com/join/r4BM4jRK"; // public link, limit 200 (live once Apple approves the beta)
+const IOS_STORE_URL = "https://apps.apple.com/ca/app/biyehobe/id6843200911";
 
 const ink = "rgba(13,31,26,0.72)";
-
-function Step({ n, children }: { n: number; children: React.ReactNode }) {
-  return (
-    <li className="flex gap-3 items-start">
-      <span
-        className="shrink-0 rounded-full flex items-center justify-center text-sm"
-        style={{ width: 28, height: 28, backgroundColor: "var(--green)", color: "white", fontWeight: 500 }}
-      >
-        {n}
-      </span>
-      <div className="pt-0.5 leading-relaxed" style={{ color: ink }}>{children}</div>
-    </li>
-  );
-}
 
 function Button({ href, children }: { href: string; children: React.ReactNode }) {
   return (
@@ -120,28 +105,10 @@ export default function GetPage() {
             </Card>
 
             <Card title="iPhone">
-              {IOS_TESTFLIGHT_URL ? (
-                <ol className="flex flex-col gap-4">
-                  <Step n={1}>
-                    Install Apple&apos;s free TestFlight app.
-                    <br />
-                    <Button href={TESTFLIGHT_APP_URL}>Get TestFlight</Button>
-                  </Step>
-                  <Step n={2}>
-                    Open the invite and tap Install.
-                    <br />
-                    <Button href={IOS_TESTFLIGHT_URL}>Open the invite</Button>
-                  </Step>
-                </ol>
-              ) : (
-                <p className="leading-relaxed" style={{ color: ink }}>
-                  The iPhone link is on its way. Email{" "}
-                  <a href={`mailto:${CONTACT_EMAIL}`} className="underline" style={{ color: "var(--gold-ink)" }}>
-                    {CONTACT_EMAIL}
-                  </a>{" "}
-                  and we&apos;ll send it to you.
-                </p>
-              )}
+              <p className="leading-relaxed mb-3" style={{ color: ink }}>
+                BiyeHobe is on the App Store in Canada. Tap below and install it.
+              </p>
+              <Button href={IOS_STORE_URL}>Download on the App Store</Button>
             </Card>
 
             <p className="text-sm text-center" style={{ color: "rgba(13,31,26,0.62)" }}>
