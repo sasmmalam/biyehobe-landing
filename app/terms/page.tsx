@@ -24,7 +24,7 @@ import {
   UL,
 } from "../components/Legal";
 
-const UPDATED = "18 December 2026";
+const UPDATED = "22 December 2026";
 
 export const metadata: Metadata = {
   title: "Terms of Use — BiyeHobe",
@@ -143,7 +143,7 @@ export default function Terms() {
 
         <H2 id="founding-members">Founding Members offer (early bird)</H2>
         <P>Everyone who joins the waitlist before it closes gets at least 3 months of BiyeHobe Gold, our premium membership, free at launch.</P>
-        <P>The first 500 confirmed waitlist members are Founding Members:</P>
+        <P>The first 500 people who join before the offer closes are Founding Members. That means confirmed waitlist members and people who create an account in the app during early access and complete the selfie check:</P>
         <UL>
           <LI><strong>The First 200</strong>{" "}(100 women and 100 men): 1 year of BiyeHobe Gold free, a permanent &ldquo;Founding Member&rdquo; badge, early access to new premium features before everyone else, and invitations to BiyeHobe events and promotions, including the first GTA Founding Members meetup (early 2027).</LI>
           <LI><strong>Members 201–500:</strong>{" "}3 months of BiyeHobe Gold free, plus 50% off the first year.</LI>
@@ -154,7 +154,7 @@ export default function Terms() {
           Free Gold ends on its own. You don&apos;t need to give a card for it, and it never turns into a paid plan unless you choose to buy one.
         </P>
         <P>
-          Perks start when the app launches. The offer closes when we reach 500 members or on launch day, whichever comes first. BiyeHobe Gold means our paid features, once they exist. Members who joined before 18 December 2026 keep whichever offer is better for them.
+          Perks start when the app launches. The offer closes when we reach 500 Founding Members or on the day we announce our official public launch, whichever comes first. BiyeHobe Gold means our paid features, once they exist. Members who joined before 18 December 2026 keep whichever offer is better for them.
         </P>
         <P>
           Spots are counted per confirmed waitlist sign-up; duplicate or fake sign-ups and self-referrals don&apos;t count; we may end the offer early only by closing it to new sign-ups — perks already earned are kept.

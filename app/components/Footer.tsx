@@ -6,6 +6,7 @@ const FOOTER_LINKS = [
   { label: "How It Works", href: "/how-it-works" },
   { label: "FAQ", href: "/faq" },
   { label: "Safety & trust", href: "/safety" },
+  { label: "Founding members", href: "/founding-members" },
   { label: "Child safety", href: "/child-safety" },
   { label: "Free Biodata Maker", href: "/biodata" },
   { label: "Become a Matchmaker (Ghotok) Partner", href: "/ghotok-partners" },
