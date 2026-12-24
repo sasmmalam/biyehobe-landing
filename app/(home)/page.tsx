@@ -170,7 +170,7 @@ const PROFESSIONALS = [
   { role: "Dentist", img: "pro-dentist", alt: "A dentist in navy scrubs, arms folded, in a dental clinic" },
   { role: "Engineer", img: "pro-engineer", alt: "An engineer with a coffee at a desk of monitors" },
   { role: "Teacher", img: "pro-teacher", alt: "A teacher holding a tablet beside a whiteboard of equations" },
-  { role: "Analyst", img: "pro-office", alt: "An analyst in a blazer at an office desk overlooking the city" },
+  { role: "Accountant", img: "pro-office", alt: "An accountant in a blazer at an office desk overlooking the city" },
 ];
 
 const JOURNEY = [
