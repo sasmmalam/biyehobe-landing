@@ -87,8 +87,8 @@ const FAQ_ITEMS: { q: string; a: string; link?: { href: string; label: string } 
     link: SAFETY_LINK,
   },
   {
-    q: "When does the app launch?",
-    a: "We're testing the app with a small group of people right now. Join the waitlist and we'll let you know when it opens to everyone.",
+    q: "Is the app available now?",
+    a: "Yes, in Canada. BiyeHobe is on Google Play and the App Store in Canada: get it at biyehobe.com/get. We're starting in the Greater Toronto Area. Outside Canada? Join the waitlist and we'll tell you when it opens where you live.",
   },
 ];
 
@@ -786,7 +786,7 @@ export default function Home() {
           <FadeUp className="mb-10">
             <SectionHeading
               title="Bangladeshis everywhere"
-              line="From Toronto to Sydney, find someone who shares your roots — close to where you live."
+              line="Starting in Toronto and across Canada, then more cities where Bangladeshis call home."
             />
           </FadeUp>
           <FadeUp delay={100}>

@@ -173,7 +173,7 @@ export function WaitlistCta() {
           className="text-base mb-10"
           style={{ color: "rgba(255,255,255,0.72)", fontFamily: "var(--font-sans)" }}
         >
-          Join the waitlist and we&apos;ll let you know when it opens to everyone.
+          BiyeHobe is live in Canada (biyehobe.com/get). Elsewhere, join the waitlist and we&apos;ll let you know when it opens where you live.
         </p>
         <WaitlistForm />
       </div>

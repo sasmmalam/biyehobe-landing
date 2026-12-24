@@ -13,12 +13,15 @@ export default function GoldOfferLine({
   introduce = false,
   className = "",
   shadow = false,
+  app = false,
 }: {
   onDark?: boolean;
   introduce?: boolean;
   className?: string;
   /** For text over a photo (the hero). */
   shadow?: boolean;
+  /** Next to a "Get the app" CTA (12-24, app live in Canada) instead of a waitlist CTA. */
+  app?: boolean;
 }) {
   return (
     <p
@@ -37,7 +40,7 @@ export default function GoldOfferLine({
         className="inline-block align-middle rounded-full mr-2"
         style={{ width: "6px", height: "6px", backgroundColor: "var(--gold)" }}
       />
-      Join the waitlist and get at least 3 months of{" "}
+      {app ? "Our first 200 founding members get 1 year of" : "Join the waitlist and get at least 3 months of"}{" "}
       <strong style={{ fontWeight: 500, color: onDark ? "white" : "var(--dark)" }}>
         BiyeHobe Gold
       </strong>
@@ -48,8 +51,8 @@ export default function GoldOfferLine({
         style={{ color: onDark ? "var(--gold-light)" : "var(--gold-ink)" }}
       >
         free
-      </Link>{" "}
-      when we launch. The first 200 get a full year.
+      </Link>
+      {app ? "." : " when we launch. The first 200 get a full year."}
     </p>
   );
 }

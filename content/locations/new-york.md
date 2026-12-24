@@ -7,7 +7,7 @@ intro: "From Jackson Heights to Parkchester, New York is home to the largest Ban
 cities: [Jackson Heights, Jamaica, Astoria, Ozone Park, Parkchester, Kensington, Paterson NJ]
 faq:
   - q: "Is BiyeHobe available in New York?"
-    a: "BiyeHobe is being built for Bangladeshis around the world, including New York. The app is currently in testing with a small group. Join the waitlist and we'll tell you as soon as it opens."
+    a: "Not yet. BiyeHobe is live in Canada first, starting in the Greater Toronto Area, and is growing city by city. Join the waitlist and we'll tell you as soon as it opens in New York."
   - q: "Is BiyeHobe a Bangladeshi marriage media?"
     a: "BiyeHobe is a matrimonial app. Instead of a marriage media office or a ghotok, you search and connect yourself, with your family involved as much as you like."
   - q: "Can I look for a Bangladeshi bride or groom outside New York?"

@@ -64,7 +64,7 @@ export default function FollowUs({ onDark = false }: { onDark?: boolean }) {
       >
         Stories, tips and founding member news. Follow BiyeHobe and share with family and friends.
       </p>
-      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 max-w-4xl mx-auto">
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 max-w-5xl mx-auto">
         {SOCIAL_LINKS.map((social) => (
           <li key={social.name}>
             <a
@@ -72,7 +72,7 @@ export default function FollowUs({ onDark = false }: { onDark?: boolean }) {
               target="_blank"
               rel="noopener"
               aria-label={`BiyeHobe on ${social.name}`}
-              className="flex items-center justify-center gap-2.5 rounded-full px-4 py-3.5 transition-opacity hover:opacity-85"
+              className="flex items-center justify-center gap-2.5 whitespace-nowrap rounded-full px-5 py-3.5 transition-opacity hover:opacity-85"
               style={{
                 backgroundColor: onDark ? "white" : "var(--green)",
                 color: onDark ? "var(--green)" : "white",

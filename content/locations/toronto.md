@@ -7,7 +7,7 @@ intro: "From Danforth East to Scarborough and Mississauga, the GTA has one of th
 cities: [Danforth East, Victoria Park, Scarborough, Mississauga, Brampton, Markham, Ajax, Pickering]
 faq:
   - q: "Is BiyeHobe available in Toronto?"
-    a: "BiyeHobe is built in Toronto by Ibaya Digital Inc. The app is currently in testing with a small group. Join the waitlist and we'll tell you as soon as it opens."
+    a: "Yes. BiyeHobe is built in Toronto by Ibaya Digital Inc. and is now on Google Play and the App Store in Canada. Get it at biyehobe.com/get. Our first 200 founding members get 1 year of BiyeHobe Gold membership free."
   - q: "Can I look for a Bangladeshi bride or groom outside the GTA?"
     a: "Yes. You choose how far you are willing to look, from your own neighbourhood to the rest of Canada or other countries."
   - q: "Is BiyeHobe a Bangladeshi matrimonial site or an app?"

@@ -36,7 +36,7 @@ export default async function ConfirmWaitlist({ searchParams }: Props) {
           {confirmed ? (
             <>
               <p className="text-lg mb-10" style={{ color: BODY, fontFamily: "var(--font-sans)" }}>
-                Your email is confirmed. We&apos;ll let you know when BiyeHobe opens to everyone.
+                Your email is confirmed. In Canada? BiyeHobe is on Google Play and the App Store now: biyehobe.com/get. Elsewhere, we&apos;ll let you know when it opens where you live.
               </p>
               <div
                 className="p-6 sm:p-8 rounded-2xl"
