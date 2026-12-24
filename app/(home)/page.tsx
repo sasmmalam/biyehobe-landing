@@ -15,8 +15,8 @@ import BuiltDifferently from "../components/BuiltDifferently";
 import ComingSoon from "../components/ComingSoon";
 import WaitlistForm from "../components/WaitlistForm";
 import PhoneScreen, { ScreensCaption } from "../components/PhoneScreen";
-import GoldOfferLine from "../components/GoldOffer";
 import FollowUs from "../components/SocialLinks";
+import { ANDROID_STORE_URL, IOS_STORE_URL } from "@/lib/site";
 
 // ── Fade-up animation wrapper ─────────────────────────────────────────────────
 
@@ -550,30 +550,71 @@ export default function Home() {
             by one of us, in Toronto.
           </p>
 
-          {/* CTAs */}
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a
-              href="#waitlist"
-              className="px-9 py-4 rounded-full text-base font-medium text-dark transition-opacity hover:opacity-85"
-              style={{
-                backgroundColor: "var(--gold)",
-                fontFamily: "var(--font-sans)",
-              }}
-            >
-              Join the waitlist
-            </a>
-            <a
-              href="#how"
-              className="text-sm transition-opacity hover:opacity-70"
-              style={{
-                color: "rgba(255,255,255,0.75)",
-                fontFamily: "var(--font-sans)",
-              }}
-            >
-              Learn how it works ↓
-            </a>
+          {/* CTAs (12-24: the app is live, so download, not waitlist) */}
+          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-6">
+            <div className="flex flex-col items-center gap-3">
+              <a
+                href={ANDROID_STORE_URL}
+                className="w-64 px-6 py-3.5 rounded-full text-base font-semibold text-dark text-center transition-opacity hover:opacity-85"
+                style={{ backgroundColor: "var(--gold)", fontFamily: "var(--font-sans)" }}
+              >
+                Get it on Google Play
+              </a>
+              <a
+                href={IOS_STORE_URL}
+                className="w-64 px-6 py-3.5 rounded-full text-base font-semibold text-center transition-opacity hover:opacity-85"
+                style={{ backgroundColor: "white", color: "var(--green)", fontFamily: "var(--font-sans)" }}
+              >
+                Download on the App Store
+              </a>
+            </div>
+            {/* On a computer: scan with your phone. */}
+            <div className="hidden sm:flex flex-col items-center">
+              <div className="rounded-xl p-2" style={{ backgroundColor: "white" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/get-qr.svg" alt="QR code to download BiyeHobe" width={112} height={112} />
+              </div>
+              <p
+                className="mt-2 text-xs"
+                style={{ color: "rgba(255,255,255,0.85)", fontFamily: "var(--font-sans)", textShadow: "0 2px 12px rgba(0,0,0,0.45)" }}
+              >
+                Scan with your phone
+              </p>
+            </div>
           </div>
-          <GoldOfferLine onDark shadow introduce className="mt-6 max-w-md" />
+          <p
+            className="mt-6 max-w-md mx-auto"
+            style={{
+              fontFamily: "var(--font-sans)",
+              fontSize: "14px",
+              lineHeight: 1.6,
+              color: "rgba(255,255,255,0.9)",
+              textShadow: "0 2px 12px rgba(0,0,0,0.45)",
+            }}
+          >
+            <span
+              aria-hidden="true"
+              className="inline-block align-middle rounded-full mr-2"
+              style={{ width: "6px", height: "6px", backgroundColor: "var(--gold)" }}
+            />
+            Now in Canada. Our first 200 founding members get 1 year of{" "}
+            <strong style={{ fontWeight: 600, color: "white" }}>BiyeHobe Gold</strong>, our premium
+            membership, free.{" "}
+            <Link
+              href="/founding-members"
+              className="underline underline-offset-4 transition-opacity hover:opacity-75"
+              style={{ color: "var(--gold-light)" }}
+            >
+              See all founding member perks
+            </Link>
+          </p>
+          <a
+            href="#how"
+            className="inline-block mt-4 text-sm transition-opacity hover:opacity-70"
+            style={{ color: "rgba(255,255,255,0.75)", fontFamily: "var(--font-sans)" }}
+          >
+            Learn how it works ↓
+          </a>
         </div>
       </section>
 
@@ -1009,7 +1050,7 @@ export default function Home() {
                 letterSpacing: "0.02em",
               }}
             >
-              Be Among the First.
+              Outside Canada?
             </h2>
             <p
               className="text-base mb-10"
@@ -1018,7 +1059,7 @@ export default function Home() {
                 fontFamily: "var(--font-sans)",
               }}
             >
-              Built for NRBs and Bangladeshis worldwide, with intention.
+              BiyeHobe is in Canada first. Join the waitlist and we&apos;ll tell you when it opens where you live.
             </p>
             <WaitlistForm introduceGold={false} />
           </FadeUp>

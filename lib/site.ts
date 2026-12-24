@@ -18,6 +18,9 @@ export const LOGO_IMAGE = "/logo.png";
 export const RSS_PATH = "/blog/rss.xml";
 
 /** Footer icons and the Organization JSON-LD `sameAs`. */
+export const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.biyehobe.app";
+export const IOS_STORE_URL = "https://apps.apple.com/ca/app/biyehobe/id6843200911";
+
 export const SOCIAL_LINKS = [
   { name: "Instagram", href: "https://instagram.com/biyehobe" },
   { name: "Facebook", href: "https://www.facebook.com/profile.php?id=61595085905701" },
