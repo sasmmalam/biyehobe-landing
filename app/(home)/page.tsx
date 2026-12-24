@@ -16,6 +16,7 @@ import ComingSoon from "../components/ComingSoon";
 import WaitlistForm from "../components/WaitlistForm";
 import PhoneScreen, { ScreensCaption } from "../components/PhoneScreen";
 import GoldOfferLine from "../components/GoldOffer";
+import FollowUs from "../components/SocialLinks";
 
 // ── Fade-up animation wrapper ─────────────────────────────────────────────────
 
@@ -592,6 +593,13 @@ export default function Home() {
               {stat}
             </p>
           ))}
+        </div>
+      </section>
+
+      {/* ── Follow us (12-24: big, near the top, not only in the footer) ── */}
+      <section style={{ backgroundColor: "white" }}>
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 py-12">
+          <FollowUs />
         </div>
       </section>
 
