@@ -53,7 +53,7 @@ export default function FollowUs({ onDark = false }: { onDark?: boolean }) {
           color: ink,
         }}
       >
-        Follow BiyeHobe
+        Follow &amp; subscribe
       </h2>
       <p
         className="mt-2 mb-6"
@@ -62,9 +62,9 @@ export default function FollowUs({ onDark = false }: { onDark?: boolean }) {
           color: onDark ? "rgba(255,255,255,0.8)" : "rgba(13,31,26,0.7)",
         }}
       >
-        Stories, tips and founding member news. Follow us and share with family.
+        Stories, tips and founding member news. Follow BiyeHobe and share with family and friends.
       </p>
-      <ul className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto">
+      <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 max-w-4xl mx-auto">
         {SOCIAL_LINKS.map((social) => (
           <li key={social.name}>
             <a
@@ -83,7 +83,7 @@ export default function FollowUs({ onDark = false }: { onDark?: boolean }) {
               }}
             >
               <SocialIcon name={social.name} size={24} />
-              {social.name}
+              {social.name === "YouTube" ? "Subscribe" : "Follow"} on {social.name}
             </a>
           </li>
         ))}
