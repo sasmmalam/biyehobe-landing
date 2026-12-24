@@ -158,9 +158,10 @@ export default function About() {
               className="text-base leading-relaxed mb-6"
               style={{ color: "rgba(13,31,26,0.72)" }}
             >
-              Right now we&apos;re testing the app with a small group of
-              people and fixing what they find. When it opens to everyone,
-              we&apos;ll let everyone on the waitlist know.
+              BiyeHobe is now on Google Play and the App Store in Canada,
+              starting in the Greater Toronto Area. Our first 200 members are
+              our founding members. Outside Canada? Join the waitlist and
+              we&apos;ll tell you when it opens where you live.
             </p>
             <p
               className="text-base leading-relaxed mb-10"
@@ -173,16 +174,16 @@ export default function About() {
             </p>
 
             <a
-              href="/#waitlist"
+              href="/get"
               className="inline-block px-8 py-4 rounded-full text-dark text-sm font-medium transition-opacity hover:opacity-85"
               style={{
                 backgroundColor: "var(--gold)",
                 fontFamily: "var(--font-sans)",
               }}
             >
-              Join the waitlist
+              Get the app
             </a>
-            <GoldOfferLine introduce className="mt-5" />
+            <GoldOfferLine app introduce className="mt-5" />
           </div>
         </div>
       </section>

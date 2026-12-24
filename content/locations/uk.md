@@ -7,7 +7,7 @@ intro: "The UK has one of the oldest and largest Bangladeshi communities outside
 cities: [London, Birmingham, Manchester, Oldham, Luton, Bradford]
 faq:
   - q: "Is BiyeHobe available in the UK?"
-    a: "BiyeHobe is being built for Bangladeshis around the world, including the UK. The app is currently in testing with a small group. Join the waitlist and we'll tell you as soon as it opens to everyone."
+    a: "Not yet. BiyeHobe is live in Canada first, starting in the Greater Toronto Area, and is growing city by city. Join the waitlist and we'll tell you as soon as it opens in the UK."
   - q: "Can I meet someone in another city or country?"
     a: "Yes. You choose how far you are willing to look, from your own city to the rest of the UK or other countries, using location and distance preferences."
   - q: "Is BiyeHobe only for Muslims?"

@@ -7,7 +7,7 @@ intro: "Many Bangladeshi Australians came to study or work, built careers, and a
 cities: [Sydney, Melbourne, Brisbane, Perth, Canberra, Adelaide]
 faq:
   - q: "Is BiyeHobe available in Australia?"
-    a: "BiyeHobe is being built for Bangladeshis around the world, including Australia. The app is currently in testing with a small group. Join the waitlist and we'll tell you as soon as it opens to everyone."
+    a: "Not yet. BiyeHobe is live in Canada first, starting in the Greater Toronto Area, and is growing city by city. Join the waitlist and we'll tell you as soon as it opens in Australia."
   - q: "Can I meet someone in another city or country?"
     a: "Yes. You choose how far you are willing to look, from your own city to the rest of Australia or other countries, using location and distance preferences."
   - q: "Is BiyeHobe only for Muslims?"

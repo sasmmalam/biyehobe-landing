@@ -7,7 +7,7 @@ intro: "From Toronto to Calgary, Bangladeshi Canadians are building careers, fam
 cities: [Toronto, Montreal, Calgary, Edmonton, Ottawa, Vancouver]
 faq:
   - q: "Is BiyeHobe available in Canada?"
-    a: "BiyeHobe is being built in Toronto for Bangladeshis across Canada and around the world. The app is currently in testing with a small group. Join the waitlist and we'll tell you as soon as it opens to everyone."
+    a: "Yes. BiyeHobe is now on Google Play and the App Store in Canada, starting in the Greater Toronto Area. Get it at biyehobe.com/get. Our first 200 founding members get 1 year of BiyeHobe Gold membership free."
   - q: "Can I find matches outside my own city?"
     a: "Yes. You choose how far you are willing to look, whether that's your own city, the rest of Canada, or other countries, using location and distance preferences."
   - q: "Is BiyeHobe only for Muslims?"

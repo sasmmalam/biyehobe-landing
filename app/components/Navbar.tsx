@@ -88,11 +88,11 @@ export default function Navbar({ alwaysWhite = false }: { alwaysWhite?: boolean 
             </Link>
           ))}
           <a
-            href="/#waitlist"
+            href="/get"
             className="px-5 py-2 rounded-full text-sm font-medium text-dark transition-opacity hover:opacity-85"
             style={{ backgroundColor: "var(--gold)", fontFamily: "var(--font-sans)" }}
           >
-            Join the waitlist
+            Get the app
           </a>
         </div>
 
@@ -124,12 +124,12 @@ export default function Navbar({ alwaysWhite = false }: { alwaysWhite?: boolean 
             </Link>
           ))}
           <a
-            href="/#waitlist"
+            href="/get"
             className="text-sm font-medium text-dark text-center py-3 rounded-full"
             style={{ backgroundColor: "var(--gold)" }}
             onClick={() => setMenuOpen(false)}
           >
-            Join the waitlist
+            Get the app
           </a>
         </div>
       )}

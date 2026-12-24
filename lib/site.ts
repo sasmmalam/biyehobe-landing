@@ -18,6 +18,9 @@ export const LOGO_IMAGE = "/logo.png";
 export const RSS_PATH = "/blog/rss.xml";
 
 /** Footer icons and the Organization JSON-LD `sameAs`. */
+export const ANDROID_STORE_URL = "https://play.google.com/store/apps/details?id=com.biyehobe.app";
+export const IOS_STORE_URL = "https://apps.apple.com/ca/app/biyehobe/id6843200911";
+
 export const SOCIAL_LINKS = [
   { name: "Instagram", href: "https://instagram.com/biyehobe" },
   { name: "Facebook", href: "https://www.facebook.com/profile.php?id=61595085905701" },
@@ -129,10 +132,10 @@ export const ORGANIZATION_JSON_LD = {
  * content last changed — bump it when you edit the page.
  */
 export const STATIC_PAGES: { path: string; lastModified: string }[] = [
-  { path: "/", lastModified: "2026-11-20" },
-  { path: "/about", lastModified: "2026-09-30" },
+  { path: "/", lastModified: "2026-12-24" },
+  { path: "/about", lastModified: "2026-12-24" },
   { path: "/how-it-works", lastModified: "2026-11-20" },
-  { path: "/faq", lastModified: "2026-11-20" },
+  { path: "/faq", lastModified: "2026-12-24" },
   { path: "/safety", lastModified: "2026-11-20" },
   { path: "/child-safety", lastModified: "2026-11-20" },
   { path: "/ghotok-partners", lastModified: "2026-10-14" },

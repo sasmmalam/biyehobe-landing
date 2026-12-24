@@ -34,8 +34,8 @@ const FAQ_ITEMS: FaqItem[] = [
     a: "Other signed-in members can see your profile — that's how the right person finds you. They see your city, never your email, phone number or exact location. Nobody can message you unless you both like each other. You can block anyone, which hides you from each other, report or unmatch anyone, and delete your account at any time from the app.",
   },
   {
-    q: "When does the app launch?",
-    a: "We're testing the app with a small group of people right now. Join the waitlist and we'll let you know when it opens to everyone.",
+    q: "Is the app available now?",
+    a: "Yes, in Canada. BiyeHobe is on Google Play and the App Store in Canada: get it at biyehobe.com/get. We're starting in the Greater Toronto Area. Outside Canada? Join the waitlist and we'll tell you when it opens where you live.",
   },
   {
     q: "What do I get for joining the waitlist?",
@@ -196,20 +196,20 @@ export default function FAQ() {
               fontFamily: "var(--font-sans)",
             }}
           >
-            Join the waitlist and we&apos;ll be in touch with everything you
-            need to know.
+            BiyeHobe is on Google Play and the App Store in Canada. Get it in
+            two minutes.
           </p>
           <a
-            href="/#waitlist"
+            href="/get"
             className="inline-block mt-6 px-9 py-4 rounded-full text-dark text-sm font-medium transition-opacity hover:opacity-85"
             style={{
               backgroundColor: "var(--gold)",
               fontFamily: "var(--font-sans)",
             }}
           >
-            Join the waitlist
+            Get the app
           </a>
-          <GoldOfferLine onDark introduce className="mt-5" />
+          <GoldOfferLine app onDark introduce className="mt-5" />
         </div>
       </section>
 

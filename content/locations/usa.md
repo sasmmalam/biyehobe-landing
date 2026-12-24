@@ -7,7 +7,7 @@ intro: "From Queens to Hamtramck to Los Angeles, Bangladeshi Americans are sprea
 cities: [New York, New Jersey, Michigan, Texas, California, Georgia]
 faq:
   - q: "Is BiyeHobe available in the USA?"
-    a: "BiyeHobe is being built for Bangladeshis around the world, including the United States. The app is currently in testing with a small group. Join the waitlist and we'll tell you as soon as it opens to everyone."
+    a: "Not yet. BiyeHobe is live in Canada first, starting in the Greater Toronto Area, and is growing city by city. Join the waitlist and we'll tell you as soon as it opens in the United States."
   - q: "Can I meet someone in another state or country?"
     a: "Yes. You choose how far you are willing to look, from your own city to other states or countries, using location and distance preferences."
   - q: "Is BiyeHobe only for Muslims?"

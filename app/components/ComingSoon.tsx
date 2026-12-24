@@ -88,7 +88,7 @@ export default function ComingSoon() {
       >
         In development. Features and timing may change. Founding members try them first.{" "}
         <a
-          href="#waitlist"
+          href="/founding-members"
           className="underline underline-offset-4 transition-opacity hover:opacity-70"
           style={{ color: "var(--gold-light)" }}
         >

@@ -48,7 +48,7 @@ const TABS = [
     label: "Diaspora-First",
     Icon: IconGlobe,
     heading: "Built for wherever home is.",
-    desc: "Whether you're in Toronto, London, or Dhaka — BiyeHobe finds matches across the diaspora, not just locally.",
+    desc: "Made by and for the diaspora. We're starting in Canada, in the Greater Toronto Area, and growing city by city.",
     badge: "Global + local",
   },
   {

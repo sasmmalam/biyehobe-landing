@@ -225,16 +225,16 @@ export default function HowItWorks() {
             Built for NRBs and Bangladeshis worldwide, with intention.
           </p>
           <a
-            href="/#waitlist"
+            href="/get"
             className="inline-block px-9 py-4 rounded-full text-dark text-sm font-medium transition-opacity hover:opacity-85"
             style={{
               backgroundColor: "var(--gold)",
               fontFamily: "var(--font-sans)",
             }}
           >
-            Join the waitlist
+            Get the app
           </a>
-          <GoldOfferLine onDark introduce className="mt-5" />
+          <GoldOfferLine app onDark introduce className="mt-5" />
         </div>
       </section>
 
