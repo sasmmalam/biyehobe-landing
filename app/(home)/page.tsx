@@ -183,7 +183,7 @@ const JOURNEY = [
   {
     img: "journey-2-nikah",
     alt: "A bride and groom signing their marriage papers at their wedding",
-    title: "The nikah",
+    title: "The biye",
     text: "Families involved at your pace.",
   },
   {
@@ -967,7 +967,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── From hello to nikah ── */}
+      {/* ── From hello to biye ── */}
       <section style={{ backgroundColor: "var(--cream)" }}>
         <div className="max-w-6xl mx-auto px-5 sm:px-8 py-20">
           <FadeUp className="mb-12">
@@ -980,7 +980,7 @@ export default function Home() {
                 lineHeight: 1.1,
               }}
             >
-              From hello to nikah
+              From hello to biye
             </h2>
           </FadeUp>
           <ol className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12">
