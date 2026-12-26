@@ -26,7 +26,7 @@ import {
   UL,
 } from "../components/Legal";
 
-const UPDATED = "20 November 2026";
+const UPDATED = "25 December 2026";
 const MAILTO = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Delete my account")}`;
 
 export const metadata: Metadata = {
@@ -96,7 +96,7 @@ export default function DeleteAccount() {
 
         <H3>Held by our verification partner</H3>
         <P>
-          If you verified, <strong>Didit</strong>{" "}keeps its own record of your liveness check under its own retention policy, and deleting your BiyeHobe account doesn&apos;t remove it. Email us and we&apos;ll ask Didit to delete it.
+          If you verified, we also ask <strong>Didit</strong>{" "}to delete its recording of your liveness check. This happens automatically.
         </P>
 
         <P>

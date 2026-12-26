@@ -3,8 +3,8 @@
  *
  * Privacy Policy for the BiyeHobe app and biyehobe.com. Every factual claim
  * here is traced to code in reports/data-inventory.md (file:line per row).
- * Claims that are commitments rather than code — manual deletion by email,
- * asking Didit to delete, response times — are listed in reports/latest.md
+ * Claims that are commitments rather than code — manual deletion by email and
+ * response times — are listed in reports/latest.md
  * so they are not mistaken for built features.
  *
  * The URL /privacy is load-bearing: the app's constants/legal.ts links here.
@@ -27,7 +27,7 @@ import {
   UL,
 } from "../components/Legal";
 
-const UPDATED = "20 November 2026";
+const UPDATED = "25 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — BiyeHobe",
@@ -137,7 +137,7 @@ export default function Privacy() {
 
         <H3>What Didit keeps</H3>
         <P>
-          The liveness check runs on Didit&apos;s service, and Didit keeps its recording of it under <strong>its own retention policy</strong>, which we don&apos;t control. Photo comparisons are sent to Didit with the setting that tells it not to store anything. Deleting your BiyeHobe account does <strong>not</strong>{" "}automatically delete Didit&apos;s copy of your liveness check. If you want it deleted, email us and we&apos;ll ask Didit to delete it.
+          The liveness check runs on Didit&apos;s service, and Didit keeps its own recording of it. When you delete your BiyeHobe account, we <strong>automatically ask Didit to delete that recording too</strong>. If Didit can&apos;t be reached, we keep asking until it confirms. Until then we keep only the check&apos;s reference number, not your name or photo. Photo comparisons are sent to Didit with the setting that tells it not to store anything.
         </P>
 
         <H3>What we&apos;ll never do with it</H3>
@@ -230,7 +230,7 @@ export default function Privacy() {
             ["Verification selfie and results", "You delete your account (or ask us to remove them)"],
             ["Conversations and messages", "Either person blocks the other, or either person deletes their account. Both remove the conversation for both people."],
             ["Likes, passes, notes", "You delete your account. A block also removes the match between the two of you."],
-            ["Didit's liveness recording", "Didit's own retention policy (see above)"],
+            ["Didit's liveness recording", "You delete your account and Didit confirms, or earlier under Didit's own retention policy"],
             ["Waitlist email", "You ask us to delete it"],
           ]}
         />
