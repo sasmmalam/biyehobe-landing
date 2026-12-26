@@ -5,7 +5,7 @@ import { SITE_URL } from "./site";
 
 /** Shown under the Join button and stored word for word in `consent_text`. */
 export const CONSENT_TEXT =
-  "By joining, you agree to receive emails from BiyeHobe about our launch. Unsubscribe anytime.";
+  "By joining, you agree to receive emails from BiyeHobe about opening in your country, new features and offers. Unsubscribe anytime.";
 
 export const GENDER_OPTIONS = [
   { value: "female", label: "Woman" },

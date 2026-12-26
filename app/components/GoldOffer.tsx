@@ -52,7 +52,7 @@ export default function GoldOfferLine({
       >
         free
       </Link>
-      {app ? "." : " when we launch. The first 200 get a full year."}
+      {app ? "." : " when Gold opens in your country. The first 200 get a full year."}
     </p>
   );
 }

@@ -110,9 +110,11 @@ photo files are stored, `/privacy` is the source of truth._
   reported person is never told who reported them; reporting stays open 30 days after
   an unmatch ("Recently unmatched"). The report policy (Zero tolerance / Serious / Minor)
   is published on `/safety` — keep any other copy about reports consistent with it.
-- **BiyeHobe Gold (S68)** is the name of the future paid membership — the thing the
-  waitlist offer gives away ("3 months of BiyeHobe Gold free when we launch"). It doesn't
-  exist in the app yet: never describe what it includes. First mention per page:
+- **BiyeHobe Gold (S68, features and prices public since 2026-12-26)** is the paid membership.
+  It is NOT open yet: nothing is limited or charged today. Its planned features and prices live
+  ONLY on `/gold` (`app/gold/page.tsx`); elsewhere just link there. Always say "planned", never
+  "worth $X" or "was $X". Free Gold time starts when Gold opens; the founding offer stays open until
+  500 places are taken. Never write "when we launch": the app is live in Canada. First mention per page:
   "BiyeHobe Gold, our premium membership". Never "premium" on its own. Gold accents use
   `--gold` (#C9952A) only; Gold **text** follows the gold-ink / gold-light rule. The
   offer's terms live at `/terms#founding-members`; every waitlist CTA carries

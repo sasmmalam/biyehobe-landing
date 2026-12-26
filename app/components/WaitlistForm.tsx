@@ -6,7 +6,6 @@ import ReferralShare from "./ReferralShare";
 import GoldOfferLine from "./GoldOffer";
 import {
   CONSENT_TEXT,
-  DEFAULT_COUNTRY,
   GENDER_OPTIONS,
   type Gender,
   type WaitlistResponse,
@@ -126,7 +125,7 @@ export default function WaitlistForm({ introduceGold = true }: { introduceGold?:
   const [email, setEmail] = useState("");
   const [gender, setGender] = useState<Gender | "">("");
   const [city, setCity] = useState("");
-  const [country, setCountry] = useState(DEFAULT_COUNTRY);
+  const [country, setCountry] = useState("");
   const [website, setWebsite] = useState(""); // honeypot
   const [suggestion, setSuggestion] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
@@ -329,6 +328,7 @@ export default function WaitlistForm({ introduceGold = true }: { introduceGold?:
           idPrefix="waitlist"
           className="flex flex-col sm:flex-row gap-3"
           country={country}
+          countryPlaceholder="Choose your country"
           city={city}
           onCountryChange={setCountry}
           onCityChange={setCity}

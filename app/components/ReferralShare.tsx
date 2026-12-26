@@ -103,7 +103,7 @@ export default function ReferralShare({
       >
         {link}
       </p>
-      {/* Copy only: referral months are worked out at launch. No tier or
+      {/* Copy only: referral months are worked out when Gold opens. No tier or
           spots wording here (S68) — the full offer is on /terms. */}
       <p
         style={{
@@ -121,7 +121,7 @@ export default function ReferralShare({
         >
           free
         </Link>{" "}
-        when we launch, or a full year if you&apos;re in the first 200. Each friend who joins adds a free month, up to 6.
+        when Gold opens in your country, or a full year if you&apos;re in the first 200. Each friend who joins adds a free month, up to 6.
       </p>
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
         <button type="button" onClick={copy} style={{ ...BUTTON, ...t.primary }}>

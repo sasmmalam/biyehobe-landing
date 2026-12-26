@@ -39,11 +39,11 @@ const FAQ_ITEMS: FaqItem[] = [
   },
   {
     q: "What do I get for joining the waitlist?",
-    a: "Everyone who joins the waitlist before it closes gets at least 3 months of BiyeHobe Gold, our premium membership, free at launch. The first 500 confirmed waitlist members are Founding Members. Perks start when the app launches.",
+    a: "Everyone who joins the waitlist before it closes gets at least 3 months of BiyeHobe Gold, our premium membership, free. The first 500 people who join (on the waitlist, or in the app with the selfie check done) are Founding Members. Your free Gold time starts when Gold opens in your country, so none of it is used up before then. See biyehobe.com/gold for the planned features and prices.",
     bullets: [
       "First 200 (100 women + 100 men): 1 year of BiyeHobe Gold free, a permanent Founding Member badge, early access to new premium features, and invites to BiyeHobe events, including the first GTA Founding Members meetup (early 2027).",
       "Members 201–500: 3 months of BiyeHobe Gold free + 50% off the first year.",
-      "Referrals: +1 free month for each friend who joins (up to 6). 3 friends move you into the First 200. After launch, you get another free month when a friend you referred becomes a paying Gold member.",
+      "Referrals: +1 free month for each friend who joins (up to 6). 3 friends move you into the First 200. After Gold opens, you get another free month when a friend you referred becomes a paying Gold member.",
       "Free Gold ends on its own: no card needed, and it never turns into a paid plan unless you choose one.",
     ],
     link: { href: "/terms#founding-members", label: "Full offer terms" },
