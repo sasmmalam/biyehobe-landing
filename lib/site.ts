@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 export const SITE_URL = "https://biyehobe.com";
 export const SITE_NAME = "BiyeHobe";
 export const SITE_DESCRIPTION =
-  "A serious matrimonial app for Bangladeshis worldwide, with live selfie verification. Join the waitlist.";
+  "A serious matrimonial app for Bangladeshis worldwide, with live selfie verification. Now on the App Store and Google Play in Canada.";
 export const CONTACT_EMAIL = "hello@biyehobe.com";
 /** The corporation that operates BiyeHobe (federal CBCA corporation, Toronto). Exact casing. */
 export const LEGAL_NAME = "Ibaya Digital Inc.";
@@ -132,7 +132,7 @@ export const ORGANIZATION_JSON_LD = {
  * content last changed — bump it when you edit the page.
  */
 export const STATIC_PAGES: { path: string; lastModified: string }[] = [
-  { path: "/", lastModified: "2026-12-24" },
+  { path: "/", lastModified: "2026-12-26" },
   { path: "/about", lastModified: "2026-12-24" },
   { path: "/how-it-works", lastModified: "2026-11-20" },
   { path: "/faq", lastModified: "2026-12-24" },
