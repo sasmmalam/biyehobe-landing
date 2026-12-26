@@ -6,8 +6,8 @@ import { CONTACT_EMAIL, pageMetadata } from "@/lib/site";
 
 // S73 (2026-12-22) Founding members page. Linked from the store listings, the
 // welcome email and the app's empty Discover screen. Every perk here must match
-// /terms#founding-members — change both together. BiyeHobe Gold: name only,
-// never describe its features (CLAUDE.md → Positioning).
+// /terms#founding-members — change both together. What Gold includes and
+// costs is only on /gold; link there.
 
 export const metadata: Metadata = pageMetadata({
   title: "Founding members | BiyeHobe",
@@ -69,8 +69,8 @@ export default function FoundingMembersPage() {
             <p className="mt-5 leading-relaxed text-lg" style={{ color: ink }}>
               Every community needed someone to go first. BiyeHobe&apos;s founding members are the
               people who build a serious, private place for Bangladeshis abroad to find a spouse,
-              starting in the Greater Toronto Area. New verified members join every week, and the
-              ones who come first are thanked for it.
+              starting in the Greater Toronto Area. We&apos;re growing step by step, and the ones who
+              come first are thanked for it.
             </p>
           </div>
         </section>
@@ -81,7 +81,9 @@ export default function FoundingMembersPage() {
             <div className="grid sm:grid-cols-2 gap-5">
               <Perk icon="✨" title="1 year of BiyeHobe Gold, free">
                 For the First 200 founding members (100 women and 100 men). BiyeHobe Gold is our
-                premium membership. Your free year ends on its own; no card needed.
+                premium membership. Your year starts when Gold opens and ends on its own; no card
+                needed.{" "}
+                <Link href="/gold" style={{ color: "var(--gold-ink)", textDecoration: "underline" }}>See what Gold includes</Link>
               </Perk>
               <Perk icon="🏅" title="A permanent Founding Member badge">
                 On your profile for good, so people know you were here from the start.
@@ -95,8 +97,8 @@ export default function FoundingMembersPage() {
                 events and promotions.
               </Perk>
               <Perk icon="🎁" title="More free months when you invite friends">
-                Before our official launch, each friend you refer who joins adds a free month of BiyeHobe
-                Gold membership (up to 6). After launch, when a friend you referred becomes a paying
+                Until BiyeHobe Gold opens, each friend you refer who joins adds a free month of BiyeHobe
+                Gold membership (up to 6). After that, when a friend you referred becomes a paying
                 Gold member, you get another month.
               </Perk>
               <Perk icon="💍" title="A wedding gift for our first success stories">

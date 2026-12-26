@@ -85,7 +85,7 @@ export default async function UnsubscribeWaitlist({ searchParams }: Props) {
             {view === "resubscribed" && (
               <>
                 <p className="mb-10">
-                  You&apos;ll get our emails about the BiyeHobe launch again. You can unsubscribe
+                  You&apos;ll get our BiyeHobe news and offer emails again. You can unsubscribe
                   from any of them.
                 </p>
                 <Link

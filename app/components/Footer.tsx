@@ -8,6 +8,7 @@ const FOOTER_LINKS = [
   { label: "FAQ", href: "/faq" },
   { label: "Safety & trust", href: "/safety" },
   { label: "Founding members", href: "/founding-members" },
+  { label: "BiyeHobe Gold", href: "/gold" },
   { label: "Child safety", href: "/child-safety" },
   { label: "Free Biodata Maker", href: "/biodata" },
   { label: "Become a Matchmaker (Ghotok) Partner", href: "/ghotok-partners" },
