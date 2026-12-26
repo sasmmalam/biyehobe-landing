@@ -9,7 +9,6 @@
  * The URL /terms is load-bearing: the app's constants/legal.ts links here,
  * and the signup screen says "By signing up you agree to our Terms".
  */
-import Link from "next/link";
 import type { Metadata } from "next";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -155,7 +154,7 @@ export default function Terms() {
           Free Gold ends on its own. You don&apos;t need to give a card for it, and it never turns into a paid plan unless you choose to buy one.
         </P>
         <P>
-          Your free Gold time starts on the day BiyeHobe Gold opens in your country, or on the day you join if that&apos;s later, so none of it is used up before then. The offer stays open until all 500 Founding Member places are taken. BiyeHobe Gold means our paid features, which aren&apos;t open yet. The features and prices on our <Link href="/gold" style={{ color: "var(--gold-ink)", textDecoration: "underline" }}>Gold page</Link>{" "}are what we plan today and may change before it opens. Members who joined before 18 December 2026 keep whichever offer is better for them.
+          Your free Gold time starts on the day BiyeHobe Gold opens in your country, or on the day you join if that&apos;s later, so none of it is used up before then. The offer stays open until all 500 Founding Member places are taken. BiyeHobe Gold means our paid features, which aren&apos;t open yet. The features and prices on our <InlineLink href="/gold">Gold page</InlineLink>{" "}are what we plan today and may change before it opens. Members who joined before 18 December 2026 keep whichever offer is better for them.
         </P>
         <P>
           Spots are counted per confirmed waitlist sign-up; duplicate or fake sign-ups and self-referrals don&apos;t count; we may end the offer early only by closing it to new sign-ups — perks already earned are kept.
