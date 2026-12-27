@@ -15,6 +15,7 @@ import BuiltDifferently from "../components/BuiltDifferently";
 import ComingSoon from "../components/ComingSoon";
 import WaitlistForm from "../components/WaitlistForm";
 import PhoneScreen, { ScreensCaption } from "../components/PhoneScreen";
+import SwipeRow from "../components/SwipeRow";
 import FollowUs from "../components/SocialLinks";
 import { ANDROID_STORE_URL, IOS_STORE_URL } from "@/lib/site";
 
@@ -671,7 +672,9 @@ export default function Home() {
           </FadeUp>
 
           <FadeUp delay={100}>
-            <ScreenCards cards={HOW_STEPS} numbered />
+            <SwipeRow label="app screens">
+              <ScreenCards cards={HOW_STEPS} numbered />
+            </SwipeRow>
             <ScreensCaption />
           </FadeUp>
         </div>
@@ -689,7 +692,9 @@ export default function Home() {
             />
           </FadeUp>
           <FadeUp delay={100}>
-            <ScreenCards cards={SAFETY_CARDS} />
+            <SwipeRow label="app screens">
+              <ScreenCards cards={SAFETY_CARDS} />
+            </SwipeRow>
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <ScreensCaption />
               <Link
@@ -790,7 +795,9 @@ export default function Home() {
             />
           </FadeUp>
           <FadeUp delay={100}>
-            <CityStrip />
+            <SwipeRow label="cities" controlsClassName="mt-5 sm:hidden">
+              <CityStrip />
+            </SwipeRow>
             <IllustrativeNote className="mt-4" />
           </FadeUp>
         </div>
@@ -806,6 +813,7 @@ export default function Home() {
             />
           </FadeUp>
           <FadeUp delay={100}>
+            <SwipeRow label="professions" controlsClassName="mt-5">
             <ul className="strip flex gap-4 overflow-x-auto snap-x snap-mandatory lg:grid lg:grid-cols-5 lg:gap-6 lg:overflow-visible">
               {PROFESSIONALS.map((pro) => (
                 <li
@@ -834,6 +842,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            </SwipeRow>
             <IllustrativeNote className="mt-6" />
           </FadeUp>
         </div>
