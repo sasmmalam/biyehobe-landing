@@ -15,6 +15,7 @@ import BuiltDifferently from "../components/BuiltDifferently";
 import ComingSoon from "../components/ComingSoon";
 import WaitlistForm from "../components/WaitlistForm";
 import PhoneScreen, { ScreensCaption } from "../components/PhoneScreen";
+import SwipeRow from "../components/SwipeRow";
 import FollowUs from "../components/SocialLinks";
 import { ANDROID_STORE_URL, IOS_STORE_URL } from "@/lib/site";
 
@@ -299,7 +300,8 @@ const SAFETY_CARDS: ScreenCard[] = [
   },
 ];
 
-// Phone + title + one line, four in a row. Below lg: a swipeable row that
+// Phone + title + one line, four in a row. Below lg: a swipeable row (two whole
+// phones at a time, three on tablets, so none is cut off at the edge) that
 // scrolls inside itself (no page overflow). From lg: a 4-column grid.
 function ScreenCards({
   cards,
@@ -310,14 +312,14 @@ function ScreenCards({
 }) {
   const List = numbered ? "ol" : "ul";
   return (
-    <List className="strip -mx-5 sm:-mx-8 px-5 sm:px-8 scroll-px-5 sm:scroll-px-8 pt-2 pb-8 flex gap-6 overflow-x-auto snap-x snap-mandatory lg:mx-0 lg:px-0 lg:grid lg:grid-cols-4 lg:gap-8 lg:overflow-visible">
+    <List className="strip -mx-5 sm:-mx-8 px-5 sm:px-8 scroll-px-5 sm:scroll-px-8 pt-2 pb-8 flex gap-5 sm:gap-6 overflow-x-auto snap-x snap-mandatory lg:mx-0 lg:px-0 lg:grid lg:grid-cols-4 lg:gap-8 lg:overflow-visible">
       {cards.map((card, i) => (
-        <li key={card.title} className="snap-start shrink-0 w-[200px] lg:w-auto">
+        <li key={card.title} className="snap-start shrink-0 w-[calc((100vw-60px)/2)] sm:w-[calc((100vw-112px)/3)] lg:w-auto">
           <PhoneScreen
             src={card.src}
             alt={card.alt}
-            className="w-[200px] lg:w-full lg:max-w-[260px] lg:mx-auto"
-            sizes="(min-width: 1152px) 250px, (min-width: 1024px) 22vw, 200px"
+            className="w-full lg:max-w-[260px] lg:mx-auto"
+            sizes="(min-width: 1152px) 250px, (min-width: 1024px) 22vw, (min-width: 640px) 33vw, 50vw"
           />
           <h3
             className="mt-6"
@@ -407,8 +409,7 @@ function CityStrip() {
           {CITIES.map((city) => (
             <li
               key={city.name}
-              className="snap-start shrink-0"
-              style={{ width: "min(62vw, 220px)" }}
+              className="snap-start shrink-0 w-[calc((100%-16px)/2)] sm:w-[220px]"
             >
               <figure
                 className="relative overflow-hidden rounded-2xl"
@@ -671,7 +672,9 @@ export default function Home() {
           </FadeUp>
 
           <FadeUp delay={100}>
-            <ScreenCards cards={HOW_STEPS} numbered />
+            <SwipeRow label="app screens">
+              <ScreenCards cards={HOW_STEPS} numbered />
+            </SwipeRow>
             <ScreensCaption />
           </FadeUp>
         </div>
@@ -689,7 +692,9 @@ export default function Home() {
             />
           </FadeUp>
           <FadeUp delay={100}>
-            <ScreenCards cards={SAFETY_CARDS} />
+            <SwipeRow label="app screens">
+              <ScreenCards cards={SAFETY_CARDS} />
+            </SwipeRow>
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <ScreensCaption />
               <Link
@@ -790,7 +795,9 @@ export default function Home() {
             />
           </FadeUp>
           <FadeUp delay={100}>
-            <CityStrip />
+            <SwipeRow label="cities" controlsClassName="mt-5 sm:hidden">
+              <CityStrip />
+            </SwipeRow>
             <IllustrativeNote className="mt-4" />
           </FadeUp>
         </div>
@@ -806,11 +813,12 @@ export default function Home() {
             />
           </FadeUp>
           <FadeUp delay={100}>
+            <SwipeRow label="professions" controlsClassName="mt-5">
             <ul className="strip flex gap-4 overflow-x-auto snap-x snap-mandatory lg:grid lg:grid-cols-5 lg:gap-6 lg:overflow-visible">
               {PROFESSIONALS.map((pro) => (
                 <li
                   key={pro.role}
-                  className="snap-start shrink-0 w-[min(46vw,200px)] lg:w-auto"
+                  className="snap-start shrink-0 w-[calc((100%-16px)/2)] sm:w-[calc((100%-32px)/3)] lg:w-auto"
                 >
                   <figure>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -834,6 +842,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            </SwipeRow>
             <IllustrativeNote className="mt-6" />
           </FadeUp>
         </div>

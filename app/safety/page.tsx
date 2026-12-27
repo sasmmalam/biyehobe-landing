@@ -3,6 +3,7 @@ import Link from "next/link";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PhoneScreen, { ScreensCaption } from "../components/PhoneScreen";
+import SwipeRow from "../components/SwipeRow";
 import { CONTACT_EMAIL, pageMetadata } from "@/lib/site";
 
 // S67. Every claim here is live in the app today (see CLAUDE.md → Positioning).
@@ -83,9 +84,10 @@ function Screens({ screens }: { screens: Screen[] }) {
   const tilts = screens.length === 1 ? [0] : screens.length === 2 ? [-2, 2] : [-2, 0, 2];
   return (
     <div>
-      <ul className={`strip -mx-5 sm:mx-0 px-5 sm:px-0 py-4 flex items-start ${few ? "justify-center" : "justify-start sm:justify-center"} gap-4 sm:gap-6 overflow-x-auto snap-x snap-mandatory md:overflow-visible`}>
+      <SwipeRow label="app screens">
+      <ul className={`strip -mx-5 sm:mx-0 px-5 sm:px-0 py-4 flex items-start ${few ? "justify-center" : "justify-start sm:justify-center"} gap-5 sm:gap-6 overflow-x-auto snap-x snap-mandatory scroll-px-5 sm:scroll-px-0 md:overflow-visible`}>
         {screens.map((s, i) => (
-          <li key={s.src} className={`snap-center shrink-0 ${s.small ? "self-end" : ""}`}>
+          <li key={s.src} className={`snap-start shrink-0 ${s.small ? "self-end" : ""}`}>
             <PhoneScreen
               src={s.src}
               alt={s.alt}
@@ -95,7 +97,7 @@ function Screens({ screens }: { screens: Screen[] }) {
                   ? "w-[130px] md:w-[150px]"
                   : few
                     ? "w-[min(40vw,200px)] md:w-[210px]"
-                    : "w-[170px] md:w-[180px]"
+                    : "w-[calc((100vw-60px)/2)] sm:w-[170px] md:w-[180px]"
               }
               sizes={
                 s.small
@@ -108,6 +110,7 @@ function Screens({ screens }: { screens: Screen[] }) {
           </li>
         ))}
       </ul>
+      </SwipeRow>
       <ScreensCaption className="mt-4 text-center" />
     </div>
   );
