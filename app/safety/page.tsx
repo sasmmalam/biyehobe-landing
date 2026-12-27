@@ -85,9 +85,9 @@ function Screens({ screens }: { screens: Screen[] }) {
   return (
     <div>
       <SwipeRow label="app screens">
-      <ul className={`strip -mx-5 sm:mx-0 px-5 sm:px-0 py-4 flex items-start ${few ? "justify-center" : "justify-start sm:justify-center"} gap-4 sm:gap-6 overflow-x-auto snap-x snap-mandatory md:overflow-visible`}>
+      <ul className={`strip -mx-5 sm:mx-0 px-5 sm:px-0 py-4 flex items-start ${few ? "justify-center" : "justify-start sm:justify-center"} gap-5 sm:gap-6 overflow-x-auto snap-x snap-mandatory scroll-px-5 sm:scroll-px-0 md:overflow-visible`}>
         {screens.map((s, i) => (
-          <li key={s.src} className={`snap-center shrink-0 ${s.small ? "self-end" : ""}`}>
+          <li key={s.src} className={`snap-start shrink-0 ${s.small ? "self-end" : ""}`}>
             <PhoneScreen
               src={s.src}
               alt={s.alt}
@@ -97,7 +97,7 @@ function Screens({ screens }: { screens: Screen[] }) {
                   ? "w-[130px] md:w-[150px]"
                   : few
                     ? "w-[min(40vw,200px)] md:w-[210px]"
-                    : "w-[170px] md:w-[180px]"
+                    : "w-[calc((100vw-60px)/2)] sm:w-[170px] md:w-[180px]"
               }
               sizes={
                 s.small

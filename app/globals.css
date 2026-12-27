@@ -187,16 +187,6 @@ body {
 .strip::-webkit-scrollbar {
   display: none;
 }
-/* Set by components/SwipeRow.tsx: fade the edge that has more to show. */
-.strip[data-more="right"] {
-  mask-image: linear-gradient(to right, #000 calc(100% - 64px), transparent);
-}
-.strip[data-more="left"] {
-  mask-image: linear-gradient(to left, #000 calc(100% - 64px), transparent);
-}
-.strip[data-more="both"] {
-  mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 64px), transparent);
-}
 
 /* ── App screens in a phone frame (S67, app/components/PhoneScreen.tsx) ───────
    The wrapper is a size container, so the frame's radius and bezel are a

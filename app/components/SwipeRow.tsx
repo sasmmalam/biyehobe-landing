@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 // Wraps one `.strip` list (a row that scrolls sideways) and shows people that
-// there is more to see: the cut-off edge fades, and arrows + dots sit under the
-// row. Everything disappears by itself when the row fits on the screen.
+// there is more to see: arrows + dots sit under the row. They disappear by
+// themselves when the row fits on the screen.
 
 export default function SwipeRow({
   children,
@@ -31,7 +31,6 @@ export default function SwipeRow({
       const atStart = max <= 4 || strip.scrollLeft <= 4;
       const atEnd = max <= 4 || strip.scrollLeft >= max - 4;
       const index = max <= 4 ? 0 : Math.round((strip.scrollLeft / max) * (count - 1));
-      strip.dataset.more = atStart && atEnd ? "" : atStart ? "right" : atEnd ? "left" : "both";
       setState((s) =>
         s.count === count && s.index === index && s.atStart === atStart && s.atEnd === atEnd
           ? s
