@@ -128,6 +128,7 @@ export async function sendEmail(message: {
   text: string;
   html?: string;
   headers?: Record<string, string>;
+  reply_to?: string;
 }): Promise<boolean> {
   const key = process.env.RESEND_API_KEY;
   if (!key) {
@@ -325,6 +326,20 @@ export async function getFoundingStats(): Promise<FoundingStats | null> {
     console.error(`[waitlist] stats failed: ${(e as Error).message}`);
     return null;
   }
+}
+
+/** Tells hello@ that someone joined, before they confirm (Shah, 2026-12-30: three people never did, unseen). */
+export async function sendPendingNotification(p: { gender: string; city: string; country: string }): Promise<void> {
+  const place = `${p.city}, ${p.country}`.replace(/\s+/g, " ");
+  await sendEmail({
+    to: CONTACT_EMAIL,
+    subject: `Waitlist: someone joined from ${place}`,
+    text: [
+      `${p.gender === "female" ? "A woman" : "A man"} from ${place} just joined the waitlist.`,
+      "They haven't confirmed their email yet. You'll get a second note when they do.",
+      "See the list: https://biyehobe-admin.vercel.app/waitlist",
+    ].join("\n\n"),
+  });
 }
 
 /** Tells hello@ about a newly confirmed signup. Counts are confirmed rows only. */
