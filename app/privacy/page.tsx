@@ -27,7 +27,7 @@ import {
   UL,
 } from "../components/Legal";
 
-const UPDATED = "25 December 2026";
+const UPDATED = "30 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — BiyeHobe",
@@ -99,6 +99,7 @@ export default function Privacy() {
           <LI>Who you like, pass on or shortlist, and any note you send with a like.</LI>
           <LI>Your conversations with people you&apos;ve matched with: the text of each message, who sent it, when, and when it was read.</LI>
           <LI>People you&apos;ve blocked, and any reports you make (see <InlineLink href="#safety">Safety records</InlineLink>).</LI>
+          <LI>If you send us a message from the app, we keep it with your app version, phone model and the screen you were on, so we can help you.</LI>
         </UL>
 
         <H3>On the website</H3>
