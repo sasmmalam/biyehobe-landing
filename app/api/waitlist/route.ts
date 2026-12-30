@@ -6,6 +6,7 @@ import {
   newConfirmToken,
   newReferralCode,
   sendConfirmationEmail,
+  sendPendingNotification,
   sha256,
 } from "@/lib/waitlist";
 import {
@@ -202,5 +203,7 @@ export async function POST(request: Request) {
     await db.from("waitlist").update({ confirm_sent_at: null }).eq("id", insertedId);
     return SEND_FAILED();
   }
+  // A failure here is logged and never shown to the person signing up.
+  await sendPendingNotification({ gender, city, country });
   return PENDING();
 }
