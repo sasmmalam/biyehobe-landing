@@ -66,6 +66,7 @@ Muted text is at least `rgba(13,31,26,0.62)` on white/cream, `rgba(255,255,255,0
 | `supabase/migrations/waitlist_v2.sql` (+ `_ROLLBACK.sql`) | Waitlist v2 schema; drops the anon insert policy. Applied by hand in the SQL editor |
 | `app/waitlist/unsubscribe/page.tsx`, `app/api/waitlist/unsubscribe/route.ts` | Unsubscribe (v3). The page unsubscribes on open and has a Re-subscribe button; the route is the one-click POST mail apps call, and also handles that button. Neither reveals whether a token belongs to anyone |
 | `supabase/migrations/waitlist_v3_unsubscribe.sql` (+ `_ROLLBACK.sql`) | Adds status `unsubscribed`, `unsubscribed_at`, `unsubscribe_token_hash` |
+| `lib/reminders.ts` | Profile reminder emails (S78): the wording, unsubscribe link and sending. Who is due is decided by `claim_profile_reminders()` in the app repo. `vercel.json` runs `/api/reminders/run` daily at 22:40 UTC (5:40 PM Toronto in winter). Unsubscribe: `app/reminders/unsubscribe`, `app/api/reminders/unsubscribe`. Shah approves wording changes |
 | `app/safety/page.tsx` | S67 Safety & trust page: verification, photo blur, messages, report/block/unmatch, report policy, location, data, tips |
 | `app/components/PhoneScreen.tsx` | S67 CSS phone frame around a real app screenshot (`public/images/app`, 946×1848) + `<ScreensCaption />`, which must accompany every block of screens |
 | `app/components/ReferralShare.tsx` | Referral link + Copy + WhatsApp, on green or on white |

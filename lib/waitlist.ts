@@ -16,7 +16,7 @@ export const CONFIRM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
 
 const SENDER = "BiyeHobe <hello@send.biyehobe.com>";
 /** Sender identification in the footer of every waitlist email. */
-const BUSINESS_LINE = `BiyeHobe, Toronto, Canada · ${CONTACT_EMAIL}`;
+export const BUSINESS_LINE = `BiyeHobe, Toronto, Canada · ${CONTACT_EMAIL}`;
 const UNSUBSCRIBE_TOKEN_PATTERN = /^[A-Za-z0-9_-]{43}$/;
 const BASE32 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
 
@@ -149,6 +149,36 @@ export async function sendEmail(message: {
 }
 
 /**
+ * The shared layout of every email to a person: wordmark, body, unsubscribe
+ * link and business line. `bodyHtml` is <tr> rows for the 480px table.
+ */
+export function emailHtml(bodyHtml: string, unsubscribeUrl: string): string {
+  return `<!doctype html>
+<html lang="en">
+  <body style="margin:0;padding:0;background-color:#FAF8F5;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#FAF8F5;">
+      <tr>
+        <td align="center" style="padding:40px 20px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;font-family:Arial,Helvetica,sans-serif;color:#0D1F1A;">
+            <tr>
+              <td style="font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:bold;color:#1B4D3E;padding-bottom:24px;">BiyeHobe</td>
+            </tr>
+            ${bodyHtml}
+            <tr>
+              <td style="font-size:12px;line-height:1.6;color:#0D1F1A;padding-top:20px;border-top:1px solid #C9952A;">
+                <a href="${unsubscribeUrl}" style="color:#0D1F1A;text-decoration:underline;">Unsubscribe</a><br />
+                ${BUSINESS_LINE}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>`;
+}
+
+/**
  * Sends an email to someone on the waitlist. EVERY email to a waitlist member
  * goes through here: it adds their own unsubscribe link and the business line
  * to the footer, plus the List-Unsubscribe headers mail apps use for their
@@ -174,29 +204,7 @@ export async function sendWaitlistEmail(
       "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
     },
     text: `${message.text}\n\n--\nUnsubscribe: ${unsubscribeUrl}\n${BUSINESS_LINE}`,
-    html: `<!doctype html>
-<html lang="en">
-  <body style="margin:0;padding:0;background-color:#FAF8F5;">
-    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#FAF8F5;">
-      <tr>
-        <td align="center" style="padding:40px 20px;">
-          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:480px;font-family:Arial,Helvetica,sans-serif;color:#0D1F1A;">
-            <tr>
-              <td style="font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:bold;color:#1B4D3E;padding-bottom:24px;">BiyeHobe</td>
-            </tr>
-            ${message.bodyHtml}
-            <tr>
-              <td style="font-size:12px;line-height:1.6;color:#0D1F1A;padding-top:20px;border-top:1px solid #C9952A;">
-                <a href="${unsubscribeUrl}" style="color:#0D1F1A;text-decoration:underline;">Unsubscribe</a><br />
-                ${BUSINESS_LINE}
-              </td>
-            </tr>
-          </table>
-        </td>
-      </tr>
-    </table>
-  </body>
-</html>`,
+    html: emailHtml(message.bodyHtml, unsubscribeUrl),
   });
 }
 
