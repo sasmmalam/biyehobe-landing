@@ -142,7 +142,7 @@ export const STATIC_PAGES: { path: string; lastModified: string }[] = [
   { path: "/biodata", lastModified: "2026-12-15" },
   { path: "/founding-members", lastModified: "2026-12-26" },
   { path: "/gold", lastModified: "2026-12-26" },
-  { path: "/privacy", lastModified: "2026-12-30" },
+  { path: "/privacy", lastModified: "2026-12-31" },
   { path: "/terms", lastModified: "2026-12-26" },
   { path: "/delete-account", lastModified: "2026-12-25" },
 ];

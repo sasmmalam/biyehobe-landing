@@ -27,7 +27,7 @@ import {
   UL,
 } from "../components/Legal";
 
-const UPDATED = "30 December 2026";
+const UPDATED = "31 December 2026";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — BiyeHobe",
@@ -207,8 +207,9 @@ export default function Privacy() {
             ["Supabase", "Our database, sign-in, file storage and server functions. Hosted in the United States (us-east-1).", "Everything described in this policy"],
             ["Didit", "Liveness check and photo matching", "Your liveness check; your main photo and selfie when comparing them; an internal account number (not your name or email)"],
             ["Vercel", "Hosts biyehobe.com", "Standard web request information, such as IP address"],
-            ["Expo (EAS)", "Builds the app", "Nothing from the app while you use it"],
-            ["Google Play", "Distributes the Android app", "What Google collects under its own policy when you install"],
+            ["Expo", "Builds the app and passes on notifications", "Your phone's notification address, and the notification's text: for a message, the sender's first name and the start of the message"],
+            ["Google and Apple", "Offer the app in their stores and deliver notifications to your phone", "The same notification text, and what they collect under their own policies"],
+            ["Resend", "Sends our emails", "Your email address and the email's text"],
           ]}
         />
         <P>
