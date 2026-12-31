@@ -104,7 +104,7 @@ export default function Privacy() {
 
         <H3>On the website</H3>
         <P>
-          If you join the waitlist, we store your email address and the time you signed up. That&apos;s all. The website sets no advertising or tracking cookies and runs no analytics.
+          If you join the waitlist, we store your email address, whether you&apos;re a woman or a man, your city and country, when you signed up and confirmed, and who referred you, if anyone. We also keep a scrambled version of your internet address, to stop spam sign-ups. The website sets no advertising or tracking cookies and runs no analytics.
         </P>
 
         <H2 id="biometric">Your verification selfie (biometric data)</H2>
