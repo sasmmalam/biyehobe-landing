@@ -1,4 +1,5 @@
 import { sendDueReminders } from "@/lib/reminders";
+import { sendCourtesyEmails } from "@/lib/waitlist-courtesy";
 
 // GET /api/reminders/run: Vercel Cron calls this once a day (vercel.json).
 //
@@ -17,5 +18,6 @@ export async function GET(request: Request) {
     return new Response(null, { status: 401 });
   }
   const result = await sendDueReminders();
+  await sendCourtesyEmails(); // one time only, see the file
   return Response.json({ ok: result !== null }, { status: result ? 200 : 503, headers: { "Cache-Control": "no-store" } });
 }
